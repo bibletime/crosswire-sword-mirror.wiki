@@ -1,6 +1,6 @@
 This is how this Git mirror for the original Sword SVN repository at crosswire.org was created (more or less):
 
-```
+```sh
 git svn clone https://crosswire.org/svn/sword --stdlayout --preserve-empty-dirs --prefix=svn/ sword-mirror.git
 # while true; do git svn clone https://crosswire.org/svn/sword --stdlayout --preserve-empty-dirs --prefix=svn/ sword-mirror.git && break; done
 mv sword-mirror.git/.git sword-mirror.git.new
