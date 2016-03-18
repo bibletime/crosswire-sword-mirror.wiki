@@ -31,3 +31,6 @@ To update one may use
 git svn fetch
 git push --force --mirror origin
 ```
+
+# Issues
+If this repository is not properly updating or there are other issues with it, please contact us on the #bibletime channel on the FreeNode IRC network.
