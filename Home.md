@@ -1,3 +1,5 @@
+# Creating the mirror repository
+
 This is how this Git mirror for the original Sword SVN repository at crosswire.org was created (more or less):
 
 ```sh
@@ -19,4 +21,13 @@ sed -i -e 's_refs/heads/master_refs/heads/trunk_g' info/refs
 git remote add origin git@github.com:bibletime/crosswire-sword-mirror.git
 git config --add remote.origin.push 'refs/remotes/svn/*:refs/heads/*'
 git fsck --strict # just in case
+git push --force --mirror origin
+```
+
+# Updating
+
+To update one may use
+```sh
+git svn fetch
+git push --force --mirror origin
 ```
