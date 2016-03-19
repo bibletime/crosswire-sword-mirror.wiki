@@ -24,6 +24,32 @@ git fsck --strict # just in case
 git push --force --mirror origin
 ```
 
+## Notes
+We did not use `--authors-file=` for this mirror, but if you ever need such a file for `git svn`, you can use this one:
+```
+(no author) = Unknown author <somebody@crosswire.org>
+benpmorgan = Ben Morgan <benpmorgan@gmail.com>
+charcoal = Karl Kleinpaste <karl@kleinpaste.org>
+chrislit = Chris Little <chrislit@crosswire.org>
+dglassey = Daniel Glassey <danglassey@ntlworld.com>
+dmsmith = DM Smith <dmsmith@crosswire.org>
+dtrotzjr = David Trotz <dtrotzjr@sbcglobal.net>
+greg.hellings = Greg Hellings <greg.hellings@gmail.com>
+jansorg = Joachim Ansorg <joachim@ansorgs.de>
+joachim = Joachim Ansorg <joachim@ansorgs.de>
+lefticus = Jason Turner <lefticus@gmail.com>
+mdbergmann = Manfred Bergmann <bergmannmd@wet.de>
+mg = Martin Gruner <mg.pub@gmx.net>
+mgruner = Martin Gruner <mg.pub@gmx.net>
+refdoc = Peter von Kaehne <refdoc@gmx.net>
+scribe = Troy A. Griffitts <scribe@crosswire.org>
+sterling = Andrew Sterling Hanenkamp <sterling@hanenkamp.com>
+tbiggs = Terry Biggs <tbiggs@infinet.com>
+trampster = Daniel Hughes <trampster@gmail.com>
+tuhlmann = Torsten Uhlmann <tuhlmann@unknown>
+willthimbleby = Will Thimbleby <wjt100@york.ac.uk>
+```
+
 # Updating
 
 To update one may use
